@@ -31,8 +31,13 @@ DEFAULT_BRANCH = "main"
 
 VALID_CATEGORIES = frozenset(("scenario", "character", "lorebook", "preset", "theme"))
 ALLOWED_ZIP_EXTS = frozenset((".json", ".png", ".jpg", ".jpeg", ".webp", ".gif", ".mp3", ".wav", ".ogg", ".txt", ".md"))
-FORBIDDEN_EXTS = frozenset((".js", ".mjs", ".cjs", ".ts", ".py", ".pyc", ".sh", ".bat", ".cmd", ".ps1", ".exe", ".dll", ".so", ".html", ".htm", ".svg", ".php"))
+FORBIDDEN_EXTS = frozenset((
+    ".js", ".mjs", ".cjs", ".ts", ".py", ".pyc", ".sh", ".bat", ".cmd",
+    ".ps1", ".exe", ".dll", ".so", ".html", ".htm", ".svg", ".php",
+    ".epub", ".docx", ".doc", ".mobi", ".azw3", ".pdf",
+))
 ALLOWED_TOP_FOLDERS = frozenset(("characters", "lorebooks", "personas", "presets", "scenarios", "directives", "avatars", "themes", "quick_replies"))
+MAX_PLAIN_TEXT_BYTES = 64 * 1024  # Prevent smuggling full novels inside .txt/.md files
 MAX_ZIP_BYTES = 25 * 1024 * 1024  # 25 MB
 MAX_UNZIPPED_BYTES = 60 * 1024 * 1024
 MAX_ZIP_FILES = 300
@@ -70,7 +75,9 @@ def audit_zip_file(zip_path: Path) -> tuple[dict[str, Any], dict[str, int]]:
                 raise ValueError(f"{zip_path.name}: 检测到非法路径 {info.filename!r}")
             ext = Path(name).suffix.lower()
             if ext in FORBIDDEN_EXTS or (ext and ext not in ALLOWED_ZIP_EXTS):
-                raise ValueError(f"{zip_path.name}: 禁止包含非纯数据文件 {name!r}")
+                raise ValueError(f"{zip_path.name}: 禁止包含非纯数据或原著电子书文件 {name!r}")
+            if ext in (".txt", ".md") and int(info.file_size or 0) > MAX_PLAIN_TEXT_BYTES:
+                raise ValueError(f"{zip_path.name}: 文本文件过大（禁止夹带原著小说正文） {name!r}")
 
             total_unpacked += int(info.file_size or 0)
             if total_unpacked > MAX_UNZIPPED_BYTES:
