@@ -1,0 +1,43 @@
+name: 📦 创意工坊作品投稿（免 Fork 拖拽上传）
+description: 直接拖入酒馆导出的投稿压缩包，审核通过后机器人自动全网上架！
+title: "[投稿] "
+labels: ["submission"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ### 🎉 欢迎向 AGY-Tavern 官方创意工坊投稿！
+        **完全不需要 Fork 仓库，也不需要懂 Git**：
+        1. 在酒馆「🎨 创意工坊」点击 **「📤 打包投稿作品」**，勾选要分享的资产并生成 `*_workshop_submit.zip`；
+        2. 把该 `.zip` 压缩包**直接拖进下方「投稿压缩包」文本框**，等上传链接出现后点击底部 **Submit new issue**；
+        3. 维护者审核并贴上 `approved` 标签后，GitHub Actions 机器人会自动完成安全扫描、更新 `index.json` 并全网上架！
+
+  - type: input
+    id: pack_title
+    attributes:
+      label: 作品名称与一句话亮点
+      description: 方便维护者快速了解你的作品（最终展示信息以包内 meta.json 为准）
+      placeholder: 例如：雨夜侦探录 —— 5 幕本格推理导演剧本（含主角立绘与世界书）
+    validations:
+      required: true
+
+  - type: textarea
+    id: zip_attachment
+    attributes:
+      label: 投稿压缩包（请直接把 *_workshop_submit.zip 拖进此框）
+      description: 拖入后会出现类似 `[xxx_workshop_submit.zip](https://github.com/user-attachments/files/...)` 的蓝色附件链接，请等待上传 100% 完成后再提交。
+      placeholder: 在这里直接拖入 AGY-Tavern 导出的 *_workshop_submit.zip 压缩包……
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: compliance
+    attributes:
+      label: 原创与合规确认
+      options:
+        - label: 本作品为全年龄（safe）纯数据内容，不含任何恶意脚本、违法违规或 R18/NSFW 素材
+          required: true
+        - label: 本作品不包含受版权保护的原著小说正文（蒸馏剧本仅含轻量骨架，玩家可本地 BYOB 挂载原著）
+          required: true
+        - label: 我同意将该资源包公开收录至 AGY-Tavern 官方创意工坊供玩家免费下载游玩
+          required: true

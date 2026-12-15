@@ -1,0 +1,117 @@
+name: Issue Submission Auto-Publish
+
+on:
+  issues:
+    types: [labeled]
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  publish-approved-issue:
+    if: github.event.label.name == 'approved'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Verify maintainer permission
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          ACTOR: ${{ github.actor }}
+          OWNER: ${{ github.repository_owner }}
+          REPO: ${{ github.repository }}
+        run: |
+          if [ "$ACTOR" = "$OWNER" ]; then
+            echo "Verified repository owner: $ACTOR"
+            exit 0
+          fi
+          PERM=$(gh api "repos/${REPO}/collaborators/${ACTOR}/permission" --jq '.permission' 2>/dev/null || echo "none")
+          echo "Actor $ACTOR permission: $PERM"
+          if [ "$PERM" != "admin" ] && [ "$PERM" != "maintain" ] && [ "$PERM" != "write" ]; then
+            echo "::error::Only repository maintainers may trigger Workshop publishing."
+            exit 1
+          fi
+
+      - name: Checkout main repository
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Download, audit, and ingest attached submission zip
+        id: ingest
+        continue-on-error: true
+        env:
+          ISSUE_BODY: ${{ github.event.issue.body }}
+        run: |
+          python scripts/ingest_issue_pack.py \
+            --root "$GITHUB_WORKSPACE" \
+            --repo "${{ github.repository }}" \
+            --branch "main" \
+            --out-json "${RUNNER_TEMP}/ingest_result.json"
+
+      - name: Commit & push published pack on success
+        if: steps.ingest.outcome == 'success'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          ISSUE_NUM: ${{ github.event.issue.number }}
+          REPO: ${{ github.repository }}
+        run: |
+          PACK_ID=$(python -c "import json; print(json.load(open('${RUNNER_TEMP}/ingest_result.json', encoding='utf-8'))['pack_id'])")
+          PACK_NAME=$(python -c "import json; print(json.load(open('${RUNNER_TEMP}/ingest_result.json', encoding='utf-8'))['name'])")
+          PACK_VER=$(python -c "import json; print(json.load(open('${RUNNER_TEMP}/ingest_result.json', encoding='utf-8'))['version'])")
+          PACK_AUTHOR=$(python -c "import json; print(json.load(open('${RUNNER_TEMP}/ingest_result.json', encoding='utf-8'))['author'])")
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "packs/${PACK_ID}" index.json
+          if git diff --cached --quiet; then
+            echo "No repository changes detected."
+          else
+            git commit -m "feat(workshop): publish ${PACK_ID} v${PACK_VER} (from #${ISSUE_NUM}) [skip ci]"
+            git push origin main
+          fi
+
+          gh label create "published" --repo "$REPO" --color "22c55e" --description "已通过安检并上架到创意工坊" --force || true
+          python - <<'PY'
+          import json, os, pathlib
+          res = json.loads(pathlib.Path(os.environ["RUNNER_TEMP"], "ingest_result.json").read_text(encoding="utf-8"))
+          msg = (
+              "🎉 **投稿已通过自动安检并成功上架！**\n\n"
+              f"- **作品 ID**：`{res['pack_id']}`\n"
+              f"- **作品名称**：{res['name']}（v{res['version']}）\n"
+              f"- **作者署名**：{res['author']}\n"
+              f"- **包含封面**：{'是' if res.get('has_cover') else '否（自动分类封面）'}\n\n"
+              "所有玩家现在打开 AGY-Tavern「🎨 创意工坊」点击 **🔄 刷新列表** 即可一键安装你的作品，感谢分享！✨\n"
+          )
+          pathlib.Path(os.environ["RUNNER_TEMP"], "comment.md").write_text(msg, encoding="utf-8")
+          PY
+
+          gh issue comment "$ISSUE_NUM" --repo "$REPO" --body-file "${RUNNER_TEMP}/comment.md"
+          gh issue edit "$ISSUE_NUM" --repo "$REPO" --add-label "published"
+          gh issue close "$ISSUE_NUM" --repo "$REPO" --reason completed
+
+      - name: Report audit error and remove approved label on failure
+        if: steps.ingest.outcome != 'success'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          ISSUE_NUM: ${{ github.event.issue.number }}
+          REPO: ${{ github.repository }}
+        run: |
+          python - <<'PY'
+          import json, os, pathlib
+          p = pathlib.Path(os.environ["RUNNER_TEMP"], "ingest_result.json")
+          err = json.loads(p.read_text(encoding="utf-8")).get("error", "未知校验错误") if p.is_file() else "未能解析投稿包，请检查 Actions 日志"
+          msg = (
+              "⚠️ **自动安检未通过，已暂缓上架：**\n\n"
+              f"> {err}\n\n"
+              "请根据上方提示修正后重新在酒馆导出 `*_workshop_submit.zip`，编辑本 Issue 替换附件后通知维护者重新审核。\n"
+          )
+          pathlib.Path(os.environ["RUNNER_TEMP"], "error_comment.md").write_text(msg, encoding="utf-8")
+          PY
+          gh issue edit "$ISSUE_NUM" --repo "$REPO" --remove-label "approved" || true
+          gh issue comment "$ISSUE_NUM" --repo "$REPO" --body-file "${RUNNER_TEMP}/error_comment.md"
+          exit 1
