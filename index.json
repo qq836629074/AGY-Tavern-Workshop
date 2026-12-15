@@ -1,0 +1,126 @@
+{
+  "schema_version": 1,
+  "registry_id": "official_agy_workshop",
+  "registry_name": "AGY-Tavern 官方创意工坊",
+  "registry_url": "https://github.com/qq836629074/AGY-Tavern-Workshop",
+  "updated_at": "2026-12-15T11:52:03Z",
+  "count": 4,
+  "items": [
+    {
+      "id": "cultivation_realm_codex",
+      "name": "九霄修仙境界与灵宝大典",
+      "category": "lorebook",
+      "author": "AGY-Tavern 官方工坊",
+      "author_url": "",
+      "version": "1.0.0",
+      "min_app_version": "0.6.0",
+      "description": "即插即用的东方修仙通用 Lorebook：完整收录炼气→筑基→金丹→元婴→化神→渡劫境界体系、灵根资质、宗门礼制与法宝品阶，有效防止 AI 写修仙文时战力与设定跑偏。",
+      "tags": [
+        "东方仙侠",
+        "修仙境界",
+        "通用世界书",
+        "防战力崩坏"
+      ],
+      "rating": "safe",
+      "featured": true,
+      "updated_at": "2026-12-15",
+      "download_url": "https://raw.githubusercontent.com/qq836629074/AGY-Tavern-Workshop/main/packs/cultivation_realm_codex/cultivation_realm_codex.agypack.zip",
+      "filename": "cultivation_realm_codex.agypack.zip",
+      "size_bytes": 1431,
+      "sha256": "dd0ba1c2b91de7f48216e8ae69b9dfa7f92fd2ee1f67f4601e60eaba77b8ad06",
+      "cover_url": "",
+      "counts": {
+        "lorebooks": 1
+      },
+      "changelog": "首发上线：4 条高命中精准触发修仙设定词条。"
+    },
+    {
+      "id": "cyber_catgirl_nyx",
+      "name": "星港黑客猫娘 · 妮克斯",
+      "category": "character",
+      "author": "AGY-Tavern 官方工坊",
+      "author_url": "",
+      "version": "1.0.0",
+      "min_app_version": "0.6.0",
+      "description": "活跃在霓虹轨道港下城区的天才白帽黑客猫娘，全息护目镜下藏着一双异色瞳，自带 3 条不同切入点的精品开场白与星港世界书。",
+      "tags": [
+        "赛博朋克",
+        "猫娘",
+        "黑客",
+        "多开场白"
+      ],
+      "rating": "safe",
+      "featured": true,
+      "updated_at": "2026-12-15",
+      "download_url": "https://raw.githubusercontent.com/qq836629074/AGY-Tavern-Workshop/main/packs/cyber_catgirl_nyx/cyber_catgirl_nyx.agypack.zip",
+      "filename": "cyber_catgirl_nyx.agypack.zip",
+      "size_bytes": 2010,
+      "sha256": "447f40d5fb520a995f5ebdb3ddbf6240d1cf81f57df4cf8818996ec566f09c6b",
+      "cover_url": "",
+      "counts": {
+        "characters": 1,
+        "lorebooks": 1
+      },
+      "changelog": "首发上线：含 3 条备选开场白与星港专属设定。"
+    },
+    {
+      "id": "lightnovel_galgame_presets",
+      "name": "轻小说 & 甜宠 Galgame 细腻文风套件",
+      "category": "preset",
+      "author": "AGY-Tavern 官方工坊",
+      "author_url": "",
+      "version": "1.0.0",
+      "min_app_version": "0.6.0",
+      "description": "专为 AGY-Tavern 调校的两套高口碑对话文风预设（日式轻小说电影感 + 甜宠 Galgame 沉浸对白），内置防复读、去翻译腔、保留角色活人感的提示词骨架。",
+      "tags": [
+        "文风预设",
+        "日轻文笔",
+        "Galgame",
+        "去AI味"
+      ],
+      "rating": "safe",
+      "featured": true,
+      "updated_at": "2026-12-15",
+      "download_url": "https://raw.githubusercontent.com/qq836629074/AGY-Tavern-Workshop/main/packs/lightnovel_galgame_presets/lightnovel_galgame_presets.agypack.zip",
+      "filename": "lightnovel_galgame_presets.agypack.zip",
+      "size_bytes": 1743,
+      "sha256": "cfd1343da2b6bf72edd6dc4b455698f976d54026f884cdff5149bd43c622209f",
+      "cover_url": "",
+      "counts": {
+        "presets": 2
+      },
+      "changelog": "首发上线：包含日轻电影感与甜宠对白两套预设。"
+    },
+    {
+      "id": "midnight_clocktower_mystery",
+      "name": "午夜钟楼：雾都侦探录",
+      "category": "scenario",
+      "author": "AGY-Tavern 官方工坊",
+      "author_url": "",
+      "version": "1.0.0",
+      "min_app_version": "0.6.0",
+      "description": "三幕沉浸式雾都推理导演剧本：在终年飘雨的伦德尔雾都，与毒舌又敏锐的私家侦探苏晚晴联手破解「零点停摆的星象钟楼」连环失踪案。含领衔角色卡、雾都设定世界书与悬疑节奏导演规则。",
+      "tags": [
+        "悬疑推理",
+        "维多利亚雾都",
+        "多幕剧本",
+        "双人搭档"
+      ],
+      "rating": "safe",
+      "featured": true,
+      "updated_at": "2026-12-15",
+      "download_url": "https://raw.githubusercontent.com/qq836629074/AGY-Tavern-Workshop/main/packs/midnight_clocktower_mystery/midnight_clocktower_mystery.agypack.zip",
+      "filename": "midnight_clocktower_mystery.agypack.zip",
+      "size_bytes": 3675,
+      "sha256": "48e37b27334882ab76ee382700a78b827ac6f91507364d54fdca7eb083e77582",
+      "cover_url": "",
+      "counts": {
+        "characters": 1,
+        "lorebooks": 1,
+        "scenarios": 1,
+        "directives": 1
+      },
+      "changelog": "首发上线：包含完整三幕剧本、苏晚晴角色卡与雾都世界书。"
+    }
+  ]
+}

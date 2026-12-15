@@ -1,0 +1,18 @@
+{
+  "name": "九霄修仙境界与灵宝大典",
+  "category": "lorebook",
+  "author": "AGY-Tavern 官方工坊",
+  "version": "1.0.0",
+  "min_app_version": "0.6.0",
+  "featured": true,
+  "rating": "safe",
+  "tags": [
+    "东方仙侠",
+    "修仙境界",
+    "通用世界书",
+    "防战力崩坏"
+  ],
+  "description": "即插即用的东方修仙通用 Lorebook：完整收录炼气→筑基→金丹→元婴→化神→渡劫境界体系、灵根资质、宗门礼制与法宝品阶，有效防止 AI 写修仙文时战力与设定跑偏。",
+  "changelog": "首发上线：4 条高命中精准触发修仙设定词条。",
+  "updated_at": "2026-12-15"
+}

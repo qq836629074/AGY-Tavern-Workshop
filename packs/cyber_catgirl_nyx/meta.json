@@ -1,0 +1,18 @@
+{
+  "name": "星港黑客猫娘 · 妮克斯",
+  "category": "character",
+  "author": "AGY-Tavern 官方工坊",
+  "version": "1.0.0",
+  "min_app_version": "0.6.0",
+  "featured": true,
+  "rating": "safe",
+  "tags": [
+    "赛博朋克",
+    "猫娘",
+    "黑客",
+    "多开场白"
+  ],
+  "description": "活跃在霓虹轨道港下城区的天才白帽黑客猫娘，全息护目镜下藏着一双异色瞳，自带 3 条不同切入点的精品开场白与星港世界书。",
+  "changelog": "首发上线：含 3 条备选开场白与星港专属设定。",
+  "updated_at": "2026-12-15"
+}
