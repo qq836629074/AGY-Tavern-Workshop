@@ -3,8 +3,8 @@
   "registry_id": "official_agy_workshop",
   "registry_name": "AGY-Tavern 官方创意工坊",
   "registry_url": "https://github.com/qq836629074/AGY-Tavern-Workshop",
-  "updated_at": "2026-12-15T14:40:23Z",
-  "count": 4,
+  "updated_at": "2026-12-15T15:47:26Z",
+  "count": 5,
   "items": [
     {
       "id": "cultivation_realm_codex",
@@ -121,6 +121,38 @@
         "directives": 1
       },
       "changelog": "首发上线：包含完整三幕剧本、苏晚晴角色卡与雾都世界书。"
+    },
+    {
+      "id": "sao_aincrad_chronicle",
+      "name": "刀剑神域：艾恩葛朗特编年史",
+      "category": "scenario",
+      "author": "AGY-Tavern 官方工坊",
+      "author_url": "",
+      "version": "1.0.0",
+      "min_app_version": "0.6.0",
+      "description": "七幕高还原度《刀剑神域》艾恩葛朗特生死史诗：采用「世界观引导卡」双轨架构，支持直接扮演黑衣剑士桐人或自制原创角色开局。从第 1 层红兜帽亚丝娜、托尔巴纳封弊者风波、月夜黑猫团雪夜，一路经历圈内推理、白龙锻造、74 层闪耀魔眼与黑铁宫结衣觉醒，直抵第 75 层红玉宫终战。内置 24 条精准按需触发的 Boss 机制、推理真相与分阶段防 OOC 世界书，裸跑亦稳不串台。",
+      "tags": [
+        "刀剑神域",
+        "SAO",
+        "艾恩葛朗特",
+        "世界卡",
+        "多幕剧本",
+        "原著还原"
+      ],
+      "rating": "safe",
+      "featured": true,
+      "updated_at": "2026-12-15",
+      "download_url": "https://raw.githubusercontent.com/qq836629074/AGY-Tavern-Workshop/main/packs/sao_aincrad_chronicle/sao_aincrad_chronicle.agypack.zip",
+      "filename": "sao_aincrad_chronicle.agypack.zip",
+      "size_bytes": 30852,
+      "sha256": "c8e7c53617b7f4d148321193b4736c2b01bb5d6914654bc1ca391c1d494241c9",
+      "cover_url": "https://raw.githubusercontent.com/qq836629074/AGY-Tavern-Workshop/main/packs/sao_aincrad_chronicle/cover.jpg",
+      "counts": {
+        "characters": 1,
+        "lorebooks": 1,
+        "scenarios": 1
+      },
+      "changelog": "首发上线：包含完整七幕艾恩葛朗特导演剧本、双轨世界观引导卡与 24 条高命中全层设定世界书。"
     }
   ]
 }
