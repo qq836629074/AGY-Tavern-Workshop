@@ -3,8 +3,8 @@
   "registry_id": "official_agy_workshop",
   "registry_name": "AGY-Tavern 官方创意工坊",
   "registry_url": "https://github.com/qq836629074/AGY-Tavern-Workshop",
-  "updated_at": "2026-12-15T16:09:33Z",
-  "count": 5,
+  "updated_at": "2026-12-17T05:11:41Z",
+  "count": 6,
   "items": [
     {
       "id": "cultivation_realm_codex",
@@ -156,6 +156,43 @@
         "avatars": 3
       },
       "changelog": "v1.1.1：修复文风预设为 AGY-Tavern 原生 system_instructions + style_guidelines 字段，完整呈现专属日轻影视感文风；含双玩家人设与内置高清头像封面。"
+    },
+    {
+      "id": "jjk_shibuya_shinjuku",
+      "name": "咒术回战：涉谷黑帐至新宿决战",
+      "category": "scenario",
+      "author": "AGY-Tavern 官方工坊",
+      "author_url": "",
+      "version": "1.0.0",
+      "min_app_version": "0.6.0",
+      "description": "贯通《咒术回战》两大巅峰战役的双剧本官方典藏包！内含「涉谷事变→死灭回游→人外魔境新宿决战」全8幕逆命史诗，并附带「人外魔境新宿决战直通篇」3幕剧本让玩家一键空降直面两面宿傩。采用全视角世界驱动卡与4套可自由切换的玩家人设（虎杖悠仁、五条悟、乙骨忧太与完全自定义咒术师模板），搭配24条精炼咒力机制世界书、2套原生文风预设与全套剧场版立绘头像。",
+      "tags": [
+        "咒术回战",
+        "涉谷事变",
+        "新宿决战",
+        "两面宿傩",
+        "五条悟",
+        "多视角",
+        "自定义人设",
+        "双剧本"
+      ],
+      "rating": "safe",
+      "featured": true,
+      "updated_at": "2026-12-17",
+      "download_url": "https://raw.githubusercontent.com/qq836629074/AGY-Tavern-Workshop/main/packs/jjk_shibuya_shinjuku/jjk_shibuya_shinjuku.agypack.zip",
+      "filename": "jjk_shibuya_shinjuku.agypack.zip",
+      "size_bytes": 425933,
+      "sha256": "ebb438f5bcbe3366315ea6408c7824cf9e1d01c6e240a70d910c27b219ca6af3",
+      "cover_url": "https://raw.githubusercontent.com/qq836629074/AGY-Tavern-Workshop/main/packs/jjk_shibuya_shinjuku/cover.jpg",
+      "counts": {
+        "characters": 1,
+        "lorebooks": 1,
+        "personas": 4,
+        "presets": 2,
+        "scenarios": 2,
+        "avatars": 5
+      },
+      "changelog": ""
     }
   ]
 }
