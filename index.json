@@ -3,8 +3,8 @@
   "registry_id": "official_agy_workshop",
   "registry_name": "AGY-Tavern 官方创意工坊",
   "registry_url": "https://github.com/qq836629074/AGY-Tavern-Workshop",
-  "updated_at": "2026-12-25T04:47:22Z",
-  "count": 17,
+  "updated_at": "2026-12-25T11:34:26Z",
+  "count": 18,
   "items": [
     {
       "id": "cultivation_realm_codex",
@@ -28,7 +28,7 @@
       "filename": "cultivation_realm_codex.agypack.zip",
       "size_bytes": 1431,
       "sha256": "dd0ba1c2b91de7f48216e8ae69b9dfa7f92fd2ee1f67f4601e60eaba77b8ad06",
-      "cover_url": "",
+      "cover_url": "https://raw.githubusercontent.com/qq836629074/AGY-Tavern-Workshop/main/packs/cultivation_realm_codex/cover.jpg",
       "counts": {
         "lorebooks": 1
       },
@@ -56,7 +56,7 @@
       "filename": "cyber_catgirl_nyx.agypack.zip",
       "size_bytes": 2010,
       "sha256": "447f40d5fb520a995f5ebdb3ddbf6240d1cf81f57df4cf8818996ec566f09c6b",
-      "cover_url": "",
+      "cover_url": "https://raw.githubusercontent.com/qq836629074/AGY-Tavern-Workshop/main/packs/cyber_catgirl_nyx/cover.jpg",
       "counts": {
         "characters": 1,
         "lorebooks": 1
@@ -85,7 +85,7 @@
       "filename": "lightnovel_galgame_presets.agypack.zip",
       "size_bytes": 1743,
       "sha256": "cfd1343da2b6bf72edd6dc4b455698f976d54026f884cdff5149bd43c622209f",
-      "cover_url": "",
+      "cover_url": "https://raw.githubusercontent.com/qq836629074/AGY-Tavern-Workshop/main/packs/lightnovel_galgame_presets/cover.jpg",
       "counts": {
         "presets": 2
       },
@@ -113,7 +113,7 @@
       "filename": "midnight_clocktower_mystery.agypack.zip",
       "size_bytes": 3675,
       "sha256": "48e37b27334882ab76ee382700a78b827ac6f91507364d54fdca7eb083e77582",
-      "cover_url": "",
+      "cover_url": "https://raw.githubusercontent.com/qq836629074/AGY-Tavern-Workshop/main/packs/midnight_clocktower_mystery/cover.jpg",
       "counts": {
         "characters": 1,
         "lorebooks": 1,
@@ -267,6 +267,35 @@
         "avatars": 4
       },
       "changelog": "v1.0.0：首发上线！包含 7 幕完整人界主线 + 3 幕元婴归来直通剧本、单世界卡、24 条高命中世界书、双文风预设、3 套玩家人设与国风仙侠定制封面头像。"
+    },
+    {
+      "id": "western_fantasy_codex",
+      "name": "西幻剑与魔法通用设定大典",
+      "category": "lorebook",
+      "author": "AGY-Tavern 官方工坊",
+      "author_url": "",
+      "version": "1.0.0",
+      "min_app_version": "0.6.0",
+      "description": "即插即用的经典西方奇幻通用 Lorebook：20 条精炼高命中词条完整覆盖魔法九环与八大学派、剑士斗气阶梯、神术教会、冒险者公会七阶体系、金银铜中世纪物价标尺、迷宫魔物与人/精灵/矮人/兽人/巨龙/魔族/亡灵全谱系设定，搭配 16:9 史诗封面，有效防止 AI 跑西幻团时战力通胀与设定串台。",
+      "tags": [
+        "西幻",
+        "剑与魔法",
+        "通用世界书",
+        "冒险者公会",
+        "防战力崩坏"
+      ],
+      "rating": "safe",
+      "featured": true,
+      "updated_at": "2026-12-25",
+      "download_url": "https://raw.githubusercontent.com/qq836629074/AGY-Tavern-Workshop/main/packs/western_fantasy_codex/western_fantasy_codex.agypack.zip",
+      "filename": "western_fantasy_codex.agypack.zip",
+      "size_bytes": 8498,
+      "sha256": "2d386496d27d59b4bdbe0f33206c03f26605bdf102115d3b0917a974e0d88d9d",
+      "cover_url": "https://raw.githubusercontent.com/qq836629074/AGY-Tavern-Workshop/main/packs/western_fantasy_codex/cover.jpg",
+      "counts": {
+        "lorebooks": 1
+      },
+      "changelog": "v1.0.0：首发上线！包含 2 条常驻底层法则 + 18 条精准关键词触发词条，支持与任意西幻角色卡/剧本零冲突挂载。"
     },
     {
       "id": "ai_girl_chatgpt",
