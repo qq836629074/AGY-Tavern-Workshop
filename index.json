@@ -3,8 +3,8 @@
   "registry_id": "official_agy_workshop",
   "registry_name": "AGY-Tavern 官方创意工坊",
   "registry_url": "https://github.com/qq836629074/AGY-Tavern-Workshop",
-  "updated_at": "2026-12-25T04:27:03Z",
-  "count": 16,
+  "updated_at": "2026-12-25T04:46:39Z",
+  "count": 17,
   "items": [
     {
       "id": "cultivation_realm_codex",
@@ -230,6 +230,43 @@
         "avatars": 4
       },
       "changelog": "v1.1.0：重构为清爽单世界卡架构（进剧本仅加载 1 张世界卡，不再挂载 10 张角色卡）；世界书扩充至 19 条精准单人档案与彩蛋；9 位 AI 娘独立角色卡已解耦并单独上架工坊角色区。"
+    },
+    {
+      "id": "fanren_xiuxian_epic",
+      "name": "《凡人修仙传》：凡骨问仙录（太南至元婴双剧本典藏包）",
+      "category": "scenario",
+      "author": "AGY-Tavern 官方工坊",
+      "author_url": "",
+      "version": "1.0.0",
+      "min_app_version": "0.6.0",
+      "description": "高还原度《凡人修仙传》人界篇双剧本修仙史诗！采用清爽「单世界卡 + 24 条高命中世界书」架构：含 7 幕完整主线（太南小会→血色禁地墨蛟→嘉元城墨彩环辞尘→魔道压境跨海远遁→乱星海化名厉飞雨结丹→虚天殿虎口抢鼎收银月→元婴归来震动天南）与 3 幕《元婴归来》爽感直通剧本。配套「冷峻苟道 / 仙途红颜」双文风预设与 3 套人设（韩立四伪灵根开局 / 七派双灵根精英 / 自定义散修模板），全员反派绝不降智，步步为营走出你的逆命长生路！",
+      "tags": [
+        "凡人修仙传",
+        "修仙",
+        "凡人流",
+        "苟道",
+        "世界卡",
+        "双剧本",
+        "自定义人设",
+        "多幕剧本"
+      ],
+      "rating": "safe",
+      "featured": true,
+      "updated_at": "2026-12-25",
+      "download_url": "https://raw.githubusercontent.com/qq836629074/AGY-Tavern-Workshop/main/packs/fanren_xiuxian_epic/fanren_xiuxian_epic.agypack.zip",
+      "filename": "fanren_xiuxian_epic.agypack.zip",
+      "size_bytes": 428692,
+      "sha256": "a4072532bc28f231e6512aa7d70a439eab0b5a0d29d047c896535fe70469aaed",
+      "cover_url": "https://raw.githubusercontent.com/qq836629074/AGY-Tavern-Workshop/main/packs/fanren_xiuxian_epic/cover.jpg",
+      "counts": {
+        "characters": 1,
+        "lorebooks": 1,
+        "personas": 3,
+        "presets": 2,
+        "scenarios": 2,
+        "avatars": 4
+      },
+      "changelog": "v1.0.0：首发上线！包含 7 幕完整人界主线 + 3 幕元婴归来直通剧本、单世界卡、24 条高命中世界书、双文风预设、3 套玩家人设与国风仙侠定制封面头像。"
     },
     {
       "id": "ai_girl_chatgpt",
