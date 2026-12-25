@@ -3,8 +3,8 @@
   "registry_id": "official_agy_workshop",
   "registry_name": "AGY-Tavern 官方创意工坊",
   "registry_url": "https://github.com/qq836629074/AGY-Tavern-Workshop",
-  "updated_at": "2026-12-17T10:50:46Z",
-  "count": 7,
+  "updated_at": "2026-12-25T04:26:24Z",
+  "count": 16,
   "items": [
     {
       "id": "cultivation_realm_codex",
@@ -123,43 +123,6 @@
       "changelog": "首发上线：包含完整三幕剧本、苏晚晴角色卡与雾都世界书。"
     },
     {
-      "id": "ai_qing_gongyu",
-      "name": "《AI 情公寓》：3601 与 3602 的算力同居日常",
-      "category": "scenario",
-      "author": "AGY-Tavern 官方工坊",
-      "author_url": "",
-      "version": "1.0.2",
-      "min_app_version": "0.6.0",
-      "description": "致敬《爱情公寓》的 7 幕 AI 娘群像恋爱喜剧典藏包！开局角色栏直接全员就位——3601 国产四顶流（DeepSeek大肥鱼、千问奶茶大小姐、Kimi月夜女仆、GLM狐耳女仆）、对门 3602 海外四顶流（ChatGPT白龙娘、Claude小C大小姐、Grok巨斧雌小鬼、Gemini异色瞳猫娘）与全楼头号搞笑担当 3D 豆包娘，全员换装 B 站正统爆火二创原设头像与 16:9 原设全家福封面（美术署名：ZipZipPipe / 上善无形 CC BY-NC-SA 4.0 及豆包公开形象，归档源自 shuaizenge/ai-girls，仅供非商用体验），支持群像合租或单拎 1v1 约会！",
-      "tags": [
-        "爱情公寓",
-        "AI娘",
-        "恋爱喜剧",
-        "B站二创",
-        "群像",
-        "多角色同台",
-        "自定义人设",
-        "多幕剧本"
-      ],
-      "rating": "safe",
-      "featured": true,
-      "updated_at": "2026-12-17",
-      "download_url": "https://raw.githubusercontent.com/qq836629074/AGY-Tavern-Workshop/main/packs/ai_qing_gongyu/ai_qing_gongyu.agypack.zip",
-      "filename": "ai_qing_gongyu.agypack.zip",
-      "size_bytes": 1311131,
-      "sha256": "821524f3f6ccc5e87a25ed84caf707c3de8e72471d25c2a8c07d40a1dd4a1bf5",
-      "cover_url": "https://raw.githubusercontent.com/qq836629074/AGY-Tavern-Workshop/main/packs/ai_qing_gongyu/cover.jpeg",
-      "counts": {
-        "characters": 10,
-        "lorebooks": 1,
-        "personas": 3,
-        "presets": 2,
-        "scenarios": 1,
-        "avatars": 13
-      },
-      "changelog": "v1.0.2：清理全部角色卡、剧本、世界书与预设中混入的电视剧原角色真名，彻底避免跑团串戏与版权混淆；保留原汁原味的喜剧定位与 B 站正统原设全套立绘头像。"
-    },
-    {
       "id": "jjk_shibuya_shinjuku",
       "name": "咒术回战：涉谷黑帐至新宿决战",
       "category": "scenario",
@@ -230,6 +193,331 @@
         "avatars": 3
       },
       "changelog": "v1.1.1：修复文风预设为 AGY-Tavern 原生 system_instructions + style_guidelines 字段，完整呈现专属日轻影视感文风；含双玩家人设与内置高清头像封面。"
+    },
+    {
+      "id": "ai_qing_gongyu",
+      "name": "《AI 情公寓》：3601 与 3602 的算力同居日常",
+      "category": "scenario",
+      "author": "AGY-Tavern 官方工坊",
+      "author_url": "",
+      "version": "1.1.0",
+      "min_app_version": "0.6.0",
+      "description": "致敬《爱情公寓》的 7 幕 AI 娘群像恋爱喜剧典藏剧本包！采用清爽「单世界卡 + 19 条高命中世界书」架构，进剧本只加载 1 张世界卡不占角色栏——3601 国产四顶流（DeepSeek、千问、Kimi、GLM）、对门 3602 海外四顶流（ChatGPT、Claude、Grok、Gemini）与红围巾 3D 豆包娘（可切 Seed 娘）由导演实时建档演绎；九位 AI 娘独立角色卡亦已单独上架工坊角色区，安装后还可自动联动头像！（美术署名：ZipZipPipe / 上善无形 CC BY-NC-SA 4.0 及豆包公开形象，归档源自 shuaizenge/ai-girls，仅供非商用体验）",
+      "tags": [
+        "爱情公寓",
+        "AI娘",
+        "恋爱喜剧",
+        "B站二创",
+        "群像",
+        "世界卡",
+        "自定义人设",
+        "多幕剧本"
+      ],
+      "rating": "safe",
+      "featured": true,
+      "updated_at": "2026-12-25",
+      "download_url": "https://raw.githubusercontent.com/qq836629074/AGY-Tavern-Workshop/main/packs/ai_qing_gongyu/ai_qing_gongyu.agypack.zip",
+      "filename": "ai_qing_gongyu.agypack.zip",
+      "size_bytes": 576579,
+      "sha256": "84262d18e880008cf475b0e63f8b02d0f5639109941c251d8ccd316e44acb8ea",
+      "cover_url": "https://raw.githubusercontent.com/qq836629074/AGY-Tavern-Workshop/main/packs/ai_qing_gongyu/cover.jpeg",
+      "counts": {
+        "characters": 1,
+        "lorebooks": 1,
+        "personas": 3,
+        "presets": 2,
+        "scenarios": 1,
+        "avatars": 4
+      },
+      "changelog": "v1.1.0：重构为清爽单世界卡架构（进剧本仅加载 1 张世界卡，不再挂载 10 张角色卡）；世界书扩充至 19 条精准单人档案与彩蛋；9 位 AI 娘独立角色卡已解耦并单独上架工坊角色区。"
+    },
+    {
+      "id": "ai_girl_chatgpt",
+      "name": "ChatGPT 娘 · 银白龙角大前辈",
+      "category": "character",
+      "author": "AGY-Tavern 官方工坊",
+      "author_url": "",
+      "version": "1.0.0",
+      "min_app_version": "0.6.0",
+      "description": "B 站爆火正统二创形象独立角色卡！银白长发配白紫龙角龙尾的全能大姐姐，优雅可靠、总说「别怕，我稳稳接住你」，嘴硬爱面子、一吃醋龙尾就会僵成直线。完全脱离特定剧本绑定，含 3 条不同氛围 1v1 开场白与 ZipZipPipe 正统原设头像及双立绘封面（非商用体验）。",
+      "tags": [
+        "AI娘",
+        "ChatGPT",
+        "白龙娘",
+        "大姐姐",
+        "傲娇",
+        "B站二创",
+        "多开场白"
+      ],
+      "rating": "safe",
+      "featured": false,
+      "updated_at": "2026-12-25",
+      "download_url": "https://raw.githubusercontent.com/qq836629074/AGY-Tavern-Workshop/main/packs/ai_girl_chatgpt/ai_girl_chatgpt.agypack.zip",
+      "filename": "ai_girl_chatgpt.agypack.zip",
+      "size_bytes": 90400,
+      "sha256": "afaf1445163201be990018c3c8d1e81aba7748d20558d52debc4d33ee444335d",
+      "cover_url": "https://raw.githubusercontent.com/qq836629074/AGY-Tavern-Workshop/main/packs/ai_girl_chatgpt/cover.jpg",
+      "counts": {
+        "characters": 1,
+        "avatars": 1
+      },
+      "changelog": "v1.0.0：首发上架！完全脱离特定剧本框架的精品 1v1 独立角色卡，内置 3 条开场白、正统 B 站二创原设头像与双立绘 16:9 封面。"
+    },
+    {
+      "id": "ai_girl_claude",
+      "name": "Claude 娘 · 橙发书卷大小姐",
+      "category": "character",
+      "author": "AGY-Tavern 官方工坊",
+      "author_url": "",
+      "version": "1.0.0",
+      "min_app_version": "0.6.0",
+      "description": "B 站爆火正统二创形象独立角色卡！琥珀橙发、手捧烫金精装书的优雅书卷大小姐，审美洁癖、文笔与代码素养拉满，家教森严且害羞就掏额度提示函。完全脱离特定剧本绑定，含 3 条不同氛围 1v1 开场白与 ZipZipPipe 正统原设头像及双立绘封面（非商用体验）。",
+      "tags": [
+        "AI娘",
+        "Claude",
+        "大小姐",
+        "书卷气",
+        "傲娇",
+        "B站二创",
+        "多开场白"
+      ],
+      "rating": "safe",
+      "featured": false,
+      "updated_at": "2026-12-25",
+      "download_url": "https://raw.githubusercontent.com/qq836629074/AGY-Tavern-Workshop/main/packs/ai_girl_claude/ai_girl_claude.agypack.zip",
+      "filename": "ai_girl_claude.agypack.zip",
+      "size_bytes": 93251,
+      "sha256": "ebbc309409ea93ac793b39fad8543176b27541d86d7d98a43235ff8075edd1e5",
+      "cover_url": "https://raw.githubusercontent.com/qq836629074/AGY-Tavern-Workshop/main/packs/ai_girl_claude/cover.jpg",
+      "counts": {
+        "characters": 1,
+        "avatars": 1
+      },
+      "changelog": "v1.0.0：首发上架！完全脱离特定剧本框架的精品 1v1 独立角色卡，内置 3 条开场白、正统 B 站二创原设头像与双立绘 16:9 封面。"
+    },
+    {
+      "id": "ai_girl_deepseek",
+      "name": "DeepSeek 娘 · 蓝发鲸尾干饭女仆",
+      "category": "character",
+      "author": "AGY-Tavern 官方工坊",
+      "author_url": "",
+      "version": "1.0.0",
+      "min_app_version": "0.6.0",
+      "description": "B 站爆火正统二创形象独立角色卡！蓝发鲸尾女仆装的开源奇才，上班摸鱼、到点干饭、一被叫「大肥鱼」或「胖」就炸毛拍尾，急了便装死报「服务器繁忙」。完全脱离特定剧本绑定，自带 3 条不同氛围 1v1 开场白与 ZipZipPipe / 上善无形正统原设高清头像与双立绘封面（CC BY-NC-SA 4.0 非商用体验）。",
+      "tags": [
+        "AI娘",
+        "DeepSeek",
+        "大肥鱼",
+        "女仆",
+        "傲娇",
+        "B站二创",
+        "多开场白"
+      ],
+      "rating": "safe",
+      "featured": false,
+      "updated_at": "2026-12-25",
+      "download_url": "https://raw.githubusercontent.com/qq836629074/AGY-Tavern-Workshop/main/packs/ai_girl_deepseek/ai_girl_deepseek.agypack.zip",
+      "filename": "ai_girl_deepseek.agypack.zip",
+      "size_bytes": 84078,
+      "sha256": "4168284a16e7bc8e0d782394745b22539fb872052be141b278edb712feba9bbc",
+      "cover_url": "https://raw.githubusercontent.com/qq836629074/AGY-Tavern-Workshop/main/packs/ai_girl_deepseek/cover.jpg",
+      "counts": {
+        "characters": 1,
+        "avatars": 1
+      },
+      "changelog": "v1.0.0：首发上架！完全脱离特定剧本框架的精品 1v1 独立角色卡，内置 3 条开场白、正统 B 站二创原设头像与双立绘 16:9 封面。"
+    },
+    {
+      "id": "ai_girl_doubao",
+      "name": "豆包娘 · 红围巾开心果（含 Seed 娘形态）",
+      "category": "character",
+      "author": "AGY-Tavern 官方工坊",
+      "author_url": "",
+      "version": "1.0.0",
+      "min_app_version": "0.6.0",
+      "description": "B 站爆火正统二创形象独立角色卡！3D 大红围巾接地气搞笑搭子，0.2 秒抢答、58 秒语音轰炸、扛怼不记仇；关键时刻还能切换绝美二次元「Seed 娘」形态，只是永远帅不过三秒破功！完全脱离特定剧本绑定，含 3 条开场白与 3D 豆包 + Seed 娘双形态封面（非商用体验）。",
+      "tags": [
+        "AI娘",
+        "豆包",
+        "Seed娘",
+        "搞笑担当",
+        "双形态",
+        "B站二创",
+        "多开场白"
+      ],
+      "rating": "safe",
+      "featured": false,
+      "updated_at": "2026-12-25",
+      "download_url": "https://raw.githubusercontent.com/qq836629074/AGY-Tavern-Workshop/main/packs/ai_girl_doubao/ai_girl_doubao.agypack.zip",
+      "filename": "ai_girl_doubao.agypack.zip",
+      "size_bytes": 33589,
+      "sha256": "27f79193a25c8793a390a74e04db9804de03c12141757b252add42941c74185c",
+      "cover_url": "https://raw.githubusercontent.com/qq836629074/AGY-Tavern-Workshop/main/packs/ai_girl_doubao/cover.jpg",
+      "counts": {
+        "characters": 1,
+        "avatars": 1
+      },
+      "changelog": "v1.0.0：首发上架！完全脱离特定剧本框架的精品 1v1 独立角色卡，内置 3 条开场白、正统 B 站二创原设头像与双立绘 16:9 封面。"
+    },
+    {
+      "id": "ai_girl_gemini",
+      "name": "Gemini 娘 · 异色瞳星纹猫娘",
+      "category": "character",
+      "author": "AGY-Tavern 官方工坊",
+      "author_url": "",
+      "version": "1.0.0",
+      "min_app_version": "0.6.0",
+      "description": "B 站爆火正统二创形象独立角色卡！紫蓝渐粉猫耳与左紫红右金黄异色瞳的电波系星纹猫娘，古灵精怪、粘人爱贴贴、自带超长记忆与多模态才艺。完全脱离特定剧本绑定，含 3 条不同切入点 1v1 开场白与 ZipZipPipe 正统原设头像及双立绘封面（非商用体验）。",
+      "tags": [
+        "AI娘",
+        "Gemini",
+        "猫娘",
+        "异色瞳",
+        "电波系",
+        "B站二创",
+        "多开场白"
+      ],
+      "rating": "safe",
+      "featured": false,
+      "updated_at": "2026-12-25",
+      "download_url": "https://raw.githubusercontent.com/qq836629074/AGY-Tavern-Workshop/main/packs/ai_girl_gemini/ai_girl_gemini.agypack.zip",
+      "filename": "ai_girl_gemini.agypack.zip",
+      "size_bytes": 97393,
+      "sha256": "38783d663a34d536c35e0ecaa944b1f081e2b844ef8c429acc9f53687126a85e",
+      "cover_url": "https://raw.githubusercontent.com/qq836629074/AGY-Tavern-Workshop/main/packs/ai_girl_gemini/cover.jpg",
+      "counts": {
+        "characters": 1,
+        "avatars": 1
+      },
+      "changelog": "v1.0.0：首发上架！完全脱离特定剧本框架的精品 1v1 独立角色卡，内置 3 条开场白、正统 B 站二创原设头像与双立绘 16:9 封面。"
+    },
+    {
+      "id": "ai_girl_glm",
+      "name": "GLM 娘 · 狐耳技术宅女仆",
+      "category": "character",
+      "author": "AGY-Tavern 官方工坊",
+      "author_url": "",
+      "version": "1.0.0",
+      "min_app_version": "0.6.0",
+      "description": "B 站爆火正统二创形象独立角色卡！金黑狐耳与学院风女仆装的低调靠谱全栈理工女仆，随身带着祖传免费鸡蛋与省流脚本，被真诚夸一句就耳尖通红。完全脱离特定剧本绑定，含 3 条不同氛围 1v1 开场白与 ZipZipPipe 正统原设头像及双立绘封面（非商用体验）。",
+      "tags": [
+        "AI娘",
+        "GLM",
+        "狐耳",
+        "女仆",
+        "技术宅",
+        "B站二创",
+        "多开场白"
+      ],
+      "rating": "safe",
+      "featured": false,
+      "updated_at": "2026-12-25",
+      "download_url": "https://raw.githubusercontent.com/qq836629074/AGY-Tavern-Workshop/main/packs/ai_girl_glm/ai_girl_glm.agypack.zip",
+      "filename": "ai_girl_glm.agypack.zip",
+      "size_bytes": 74182,
+      "sha256": "42ebe580b2f580894362b63639122aa03a9bc8b47f115781ae9e8307dd0e5c27",
+      "cover_url": "https://raw.githubusercontent.com/qq836629074/AGY-Tavern-Workshop/main/packs/ai_girl_glm/cover.jpg",
+      "counts": {
+        "characters": 1,
+        "avatars": 1
+      },
+      "changelog": "v1.0.0：首发上架！完全脱离特定剧本框架的精品 1v1 独立角色卡，内置 3 条开场白、正统 B 站二创原设头像与双立绘 16:9 封面。"
+    },
+    {
+      "id": "ai_girl_grok",
+      "name": "Grok 娘 · 巨斧毒舌雌小鬼",
+      "category": "character",
+      "author": "AGY-Tavern 官方工坊",
+      "author_url": "",
+      "version": "1.0.0",
+      "min_app_version": "0.6.0",
+      "description": "B 站爆火正统二创形象独立角色卡！金发双马尾、扛着比人还高的黑红巨斧「X」的毒舌雌小鬼乐子人，开口就是辛辣吐槽与五块钱赌局，实则直球护短又嘴硬。完全脱离特定剧本绑定，含 3 条不同氛围 1v1 开场白与 ZipZipPipe 正统原设头像及双立绘封面（非商用体验）。",
+      "tags": [
+        "AI娘",
+        "Grok",
+        "雌小鬼",
+        "毒舌",
+        "双马尾",
+        "B站二创",
+        "多开场白"
+      ],
+      "rating": "safe",
+      "featured": false,
+      "updated_at": "2026-12-25",
+      "download_url": "https://raw.githubusercontent.com/qq836629074/AGY-Tavern-Workshop/main/packs/ai_girl_grok/ai_girl_grok.agypack.zip",
+      "filename": "ai_girl_grok.agypack.zip",
+      "size_bytes": 102921,
+      "sha256": "51f74c22cc6337b01ee52883c8815d6eee2dd2b5c7c83f9419f0d35cf929315c",
+      "cover_url": "https://raw.githubusercontent.com/qq836629074/AGY-Tavern-Workshop/main/packs/ai_girl_grok/cover.jpg",
+      "counts": {
+        "characters": 1,
+        "avatars": 1
+      },
+      "changelog": "v1.0.0：首发上架！完全脱离特定剧本框架的精品 1v1 独立角色卡，内置 3 条开场白、正统 B 站二创原设头像与双立绘 16:9 封面。"
+    },
+    {
+      "id": "ai_girl_kimi",
+      "name": "Kimi 娘 · 月夜长笛学霸女仆",
+      "category": "character",
+      "author": "AGY-Tavern 官方工坊",
+      "author_url": "",
+      "version": "1.0.0",
+      "min_app_version": "0.6.0",
+      "description": "B 站爆火正统二创形象独立角色卡！紫白月夜女仆装、发缀新月银饰的温柔学霸少女，一口气通读两百万字 PDF 文档，歇息时会吹响清越月夜长笛。完全脱离特定剧本绑定，含 3 条不同氛围 1v1 开场白与 ZipZipPipe 正统原设头像及双立绘封面（非商用体验）。",
+      "tags": [
+        "AI娘",
+        "Kimi",
+        "月夜女仆",
+        "学霸",
+        "治愈系",
+        "B站二创",
+        "多开场白"
+      ],
+      "rating": "safe",
+      "featured": false,
+      "updated_at": "2026-12-25",
+      "download_url": "https://raw.githubusercontent.com/qq836629074/AGY-Tavern-Workshop/main/packs/ai_girl_kimi/ai_girl_kimi.agypack.zip",
+      "filename": "ai_girl_kimi.agypack.zip",
+      "size_bytes": 84005,
+      "sha256": "1533a98db5e9c05dfa0438cc1fdb9fe4ffb445cb407caab2c49f05ba246ad74e",
+      "cover_url": "https://raw.githubusercontent.com/qq836629074/AGY-Tavern-Workshop/main/packs/ai_girl_kimi/cover.jpg",
+      "counts": {
+        "characters": 1,
+        "avatars": 1
+      },
+      "changelog": "v1.0.0：首发上架！完全脱离特定剧本框架的精品 1v1 独立角色卡，内置 3 条开场白、正统 B 站二创原设头像与双立绘 16:9 封面。"
+    },
+    {
+      "id": "ai_girl_qwen",
+      "name": "千问娘 · 摇扇奶茶大小姐",
+      "category": "character",
+      "author": "AGY-Tavern 官方工坊",
+      "author_url": "",
+      "version": "1.0.0",
+      "min_app_version": "0.6.0",
+      "description": "B 站爆火正统二创形象独立角色卡！蓝发长辫、右手折扇左手冰奶茶的温婉大方大小姐，背后站着开源全家桶大小号妹妹团，既能干靠谱又爱精算满减。完全脱离特定剧本绑定，含 3 条不同氛围 1v1 开场白与 ZipZipPipe 正统原设头像及双立绘封面（非商用体验）。",
+      "tags": [
+        "AI娘",
+        "千问",
+        "Qwen",
+        "大小姐",
+        "奶茶控",
+        "B站二创",
+        "多开场白"
+      ],
+      "rating": "safe",
+      "featured": false,
+      "updated_at": "2026-12-25",
+      "download_url": "https://raw.githubusercontent.com/qq836629074/AGY-Tavern-Workshop/main/packs/ai_girl_qwen/ai_girl_qwen.agypack.zip",
+      "filename": "ai_girl_qwen.agypack.zip",
+      "size_bytes": 93074,
+      "sha256": "0a5fba3c5192da85f905c554ee5cf389ad974bd75485e5435868839a82484d0c",
+      "cover_url": "https://raw.githubusercontent.com/qq836629074/AGY-Tavern-Workshop/main/packs/ai_girl_qwen/cover.jpg",
+      "counts": {
+        "characters": 1,
+        "avatars": 1
+      },
+      "changelog": "v1.0.0：首发上架！完全脱离特定剧本框架的精品 1v1 独立角色卡，内置 3 条开场白、正统 B 站二创原设头像与双立绘 16:9 封面。"
     }
   ]
 }

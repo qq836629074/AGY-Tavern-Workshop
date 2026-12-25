@@ -1,0 +1,21 @@
+{
+  "id": "ai_girl_deepseek",
+  "name": "DeepSeek 娘 · 蓝发鲸尾干饭女仆",
+  "version": "1.0.0",
+  "category": "character",
+  "author": "AGY-Tavern 官方工坊",
+  "description": "B 站爆火正统二创形象独立角色卡！蓝发鲸尾女仆装的开源奇才，上班摸鱼、到点干饭、一被叫「大肥鱼」或「胖」就炸毛拍尾，急了便装死报「服务器繁忙」。完全脱离特定剧本绑定，自带 3 条不同氛围 1v1 开场白与 ZipZipPipe / 上善无形正统原设高清头像与双立绘封面（CC BY-NC-SA 4.0 非商用体验）。",
+  "changelog": "v1.0.0：首发上架！完全脱离特定剧本框架的精品 1v1 独立角色卡，内置 3 条开场白、正统 B 站二创原设头像与双立绘 16:9 封面。",
+  "tags": [
+    "AI娘",
+    "DeepSeek",
+    "大肥鱼",
+    "女仆",
+    "傲娇",
+    "B站二创",
+    "多开场白"
+  ],
+  "featured": false,
+  "rating": "safe",
+  "updated_at": "2026-12-25"
+}
