@@ -73,6 +73,12 @@ jobs:
           else
             git commit -m "feat(workshop): publish ${PACK_ID} v${PACK_VER} (from #${ISSUE_NUM}) [skip ci]"
             git push origin main
+            sleep 2
+            curl -fsS --max-time 15 "https://purge.jsdelivr.net/gh/${REPO}@main/index.json" || true
+            for f in "packs/${PACK_ID}"/*.agypack.zip "packs/${PACK_ID}"/cover.*; do
+              [ -f "$f" ] || continue
+              curl -fsS --max-time 15 "https://purge.jsdelivr.net/gh/${REPO}@main/${f}" || true
+            done
           fi
 
           gh label create "published" --repo "$REPO" --color "22c55e" --description "已通过安检并上架到创意工坊" --force || true

@@ -47,6 +47,17 @@ jobs:
     steps:
       - name: Checkout main repository
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+
+      - name: Record changed pack assets for CDN purge
+        run: |
+          if git rev-parse --verify HEAD~1 >/dev/null 2>&1; then
+            git diff --name-only HEAD~1 HEAD -- packs/ | grep -E '(\.agypack\.zip|/cover\.(png|jpg|jpeg|webp|gif))$' > "${RUNNER_TEMP}/purge_paths.txt" || true
+          else
+            : > "${RUNNER_TEMP}/purge_paths.txt"
+          fi
+          cat "${RUNNER_TEMP}/purge_paths.txt"
 
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -66,4 +77,22 @@ jobs:
             git push
           else
             echo "index.json is already up to date."
+          fi
+
+      - name: Purge jsDelivr CDN cache for index.json and updated packs
+        continue-on-error: true
+        env:
+          REPO: ${{ github.repository }}
+        run: |
+          sleep 2
+          echo "Purging index.json..."
+          curl -fsS --max-time 15 "https://purge.jsdelivr.net/gh/${REPO}@main/index.json" || true
+          echo ""
+          if [ -s "${RUNNER_TEMP}/purge_paths.txt" ]; then
+            while IFS= read -r rel; do
+              [ -z "$rel" ] && continue
+              echo "Purging ${rel}..."
+              curl -fsS --max-time 15 "https://purge.jsdelivr.net/gh/${REPO}@main/${rel}" || true
+              echo ""
+            done < "${RUNNER_TEMP}/purge_paths.txt"
           fi
